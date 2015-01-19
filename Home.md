@@ -6,5 +6,5 @@ Welcome to the angularyii2.github.io wiki!
 
 **Fundamentals**
 
-[Entry Script](https://github.com/AngularYii2/angularyii2.github.io/wiki/Entry-Script)
-[Rest service](https://github.com/AngularYii2/angularyii2.github.io/wiki/Rest-service)
+* [Entry Script](https://github.com/AngularYii2/angularyii2.github.io/wiki/Entry-Script)
+* [Rest service](https://github.com/AngularYii2/angularyii2.github.io/wiki/Rest-service)
