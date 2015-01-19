@@ -1,3 +1,3 @@
 To fix the problem with 404 error ([issue #3](https://github.com/AngularYii2/angularyii2.github.io/issues/3)):
-* create rewrite redirect rule to index.html on your server ([apache config](https://github.com/AngularYii2/angularyii2.github.io/commit/7d9fb35c35c3490f9bf21b374fc69aa7ba8229ff#diff-8052c42ab3b8aa06a3f5f788a4ddccc2L212))
+* create redirect rule to index.html on your server ([apache config](https://github.com/AngularYii2/angularyii2.github.io/commit/7d9fb35c35c3490f9bf21b374fc69aa7ba8229ff#diff-8052c42ab3b8aa06a3f5f788a4ddccc2L212))
 * if you haven't access to server config then replace 404.html to content from index.html
